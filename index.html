@@ -28,11 +28,12 @@ a:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius
 </head>
 <body>
 <h1>Política de privacidad de Cubo 3D: Resuelve y Aprende</h1>
-<p class="date">Última actualización: 19 de diciembre de 2026</p>
+<p class="date">Última actualización: 20 de diciembre de 2026</p>
 
 <div class="summary">
   <ul>
     <li>No tienes cuenta y la app no tiene servidor propio: tus tiempos, ajustes y compras se guardan en tu teléfono y, si usas Google Play Juegos, tu progreso también en una copia en tu cuenta.</li>
+    <li>Si subes un patrón a la comunidad, su título, sus giros y tu nombre de Play Juegos se guardan en Firebase, un servicio de Google, y otros jugadores los ven cuando se aprueba el título. Puedes borrarlos desde Ajustes.</li>
     <li>Las fotos que pones en el tema Mi foto se quedan en tu teléfono. No salen de él.</li>
     <li>Los anuncios son de Google AdMob y solo aparecen si eliges ver uno. AdMob usa el ID de publicidad de tu teléfono desde que abres la app.</li>
     <li>Los pagos los hace Google Play. La app nunca ve tu tarjeta.</li>
@@ -50,6 +51,8 @@ a:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius
   <li>tu mejor racha de Supervivencia en cada cubo;</li>
   <li>las lunas, la moneda del juego que ganas al completar niveles de Contrarreloj y Supervivencia y en el Reto del día, y los packs y temas que compraste con ellas;</li>
   <li>el Reto del día: el reto que te tocó hoy, si ya lo cobraste, la fecha en que lo abriste por última vez y tu Galería (los patrones que armaste y la fecha de cada uno);</li>
+  <li>tus patrones: los que creaste (título, tamaño del cubo, giros, fecha y si los subiste a la comunidad) y el récord de cada patrón que armaste (mejor tiempo, menos giros y fecha);</li>
+  <li>la comunidad: la última lista de patrones aprobados que se descargó, los autores que ocultaste, si aceptaste los términos para subir y, si subiste algo, tu identificador de Firebase y un código para seguir con la sesión;</li>
   <li>tus ajustes: volumen, vibración, sonido, aspecto del cubo (tema y bordes, y si usas Mi foto en los modos de juego), símbolos, zoom de cada cubo, velocidad de la órbita y de las capas, inspección y el último cubo que jugaste;</li>
   <li>qué paquetes y temas compraste y hasta cuándo dura el acceso de 24 horas al 4x4;</li>
   <li>la hora de la última vez que abriste o cerraste la app, para que el acceso de 24 horas no se alargue cambiando el reloj;</li>
@@ -62,10 +65,25 @@ a:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius
 
 <h2>Guardado en la nube (Google Play Juegos)</h2>
 <p>Si tienes sesión iniciada en Google Play Juegos, la app guarda una copia de tu progreso en las partidas guardadas de Play Juegos, para que no lo pierdas si desinstalas la app o cambias de teléfono. La sesión se inicia sola al abrir la app si ya usas Play Juegos; si no quieres, puedes jugar sin ella y el progreso se queda solo en tu teléfono.</p>
-<p>La copia incluye tus estadísticas de Resolver, tus niveles y tiempos de Contrarreloj (con tus últimas partidas), tus rachas de Supervivencia, el Reto del día y tu Galería, tus lunas y los packs y temas que compraste con ellas. <strong>No incluye tus fotos de Mi foto</strong>, ni tus ajustes, ni el acceso de 24 horas al 4x4. Lo que compras con dinero no va en la copia: lo restaura Google Play.</p>
-<p>La copia se guarda en una carpeta oculta de tu Google Drive, ligada a tu cuenta de Play Juegos, y viaja cifrada. Nosotros no tenemos servidor y no recibimos esa copia: solo la lee esta app en tus teléfonos. La app lee tu nombre de jugador de Play Juegos para mostrarlo en Ajustes y no lo envía a ninguna parte. Google trata estos datos según la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</p>
-<p>Cada cuenta de Play Juegos tiene su propio progreso. Si el teléfono y la nube tienen progresos distintos, la app te pregunta cuál usar; nunca los mezcla.</p>
+<p>La copia incluye tus estadísticas de Resolver, tus niveles y tiempos de Contrarreloj (con tus últimas partidas), tus rachas de Supervivencia, el Reto del día y tu Galería, tus patrones y sus récords, tus lunas y los packs y temas que compraste con ellas. <strong>No incluye tus fotos de Mi foto</strong>, ni tus ajustes, ni el acceso de 24 horas al 4x4. Lo que compras con dinero no va en la copia: lo restaura Google Play.</p>
+<p>La copia se guarda en una carpeta oculta de tu Google Drive, ligada a tu cuenta de Play Juegos, y viaja cifrada. Nosotros no tenemos servidor y no recibimos esa copia: solo la lee esta app en tus teléfonos. La app lee tu nombre de jugador de Play Juegos para mostrarlo en Ajustes; solo sale del teléfono si subes un patrón a la comunidad (ver abajo). Google trata estos datos según la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</p>
+<p>Cada cuenta de Play Juegos tiene su propio progreso. Si el teléfono y la nube tienen progresos distintos, la app te pregunta cuál usar; solo junta tus patrones y sus récords, que se guardan de los dos lados.</p>
 <p>Para borrar la copia: en Google Drive, ve a Configuración → Administrar apps → Cubo 3D → Opciones → Borrar datos ocultos de la app. También puedes borrar tus datos de Play Juegos desde tu perfil de Play Juegos.</p>
+
+<h2>Patrones de la comunidad (Firebase)</h2>
+<p>En la Galería puedes ver y armar los patrones que suben otros jugadores, y subir los tuyos. Para eso la app usa Firebase (Cloud Firestore y Firebase Authentication), un servicio de Google.</p>
+<p><strong>Ver la comunidad.</strong> Al abrir la Galería, como mucho cada 12 horas, la app descarga la lista de patrones aprobados. No envía nada tuyo; como en cualquier conexión, Google ve la dirección IP de tu red. Sin internet, la Galería muestra lo último que se descargó.</p>
+<p><strong>Subir un patrón.</strong> Solo si tocas Subir y aceptas los términos, y solo con sesión de Google Play Juegos. La app pide a Play Juegos un código de un solo uso y Firebase lo cambia por un identificador de usuario de Firebase. Con cada patrón se envía:</p>
+<ul>
+  <li>el título que le pusiste, el tamaño del cubo y sus giros;</li>
+  <li>tu nombre de jugador de Play Juegos, que se muestra como autor;</li>
+  <li>tu identificador de Firebase y la fecha de envío;</li>
+  <li>la lista de tus patrones en revisión (como mucho 5).</li>
+</ul>
+<p>Cada título se revisa a mano antes de que otros jugadores lo vean. Mientras está en revisión, solo lo ves tú. Si no se aprueba, se borra.</p>
+<p><strong>Denunciar y ocultar.</strong> Si denuncias un patrón, se guarda qué patrón es y la fecha, no quién lo denunció. Ocultar a un autor solo cambia lo que ves en tu teléfono.</p>
+<p><strong>Borrar.</strong> En Ajustes → Borrar mis patrones de la comunidad se borran los patrones que subiste (en revisión o aprobados), tu lista de pendientes y tu usuario de Firebase; en tu teléfono siguen como «Sin subir». También puedes pedirlo por correo a la dirección de arriba. Un patrón aprobado puede retirarse si se denuncia y no cumple las reglas.</p>
+<p>Los datos se guardan en servidores de Google en Estados Unidos y viajan cifrados. Google los trata según los <a href="https://firebase.google.com/support/privacy">términos de privacidad de Firebase</a> y la <a href="https://policies.google.com/privacy">Política de Privacidad de Google</a>.</p>
 
 <h2>Tus fotos (tema Mi foto)</h2>
 <p>Si usas el tema Mi foto, eliges cada foto con el selector de archivos de Android. La app no pide permiso para ver tu galería: solo lee la foto que tú eliges. Guarda un recorte de 512 píxeles en su almacenamiento privado para mostrarlo en el cubo.</p>
@@ -92,7 +110,7 @@ a:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius
 
 <h2>Lo que no hacemos</h2>
 <ul>
-  <li>No pedimos tu nombre, correo ni ningún otro dato para usar la app.</li>
+  <li>No pedimos tu nombre, correo ni ningún otro dato para usar la app. Tu nombre de Play Juegos solo se publica si subes un patrón.</li>
   <li>No usamos herramientas de analítica ni de seguimiento propias.</li>
   <li>No vendemos datos.</li>
   <li>No accedemos a tus contactos, ubicación precisa, cámara ni micrófono.</li>
@@ -102,7 +120,7 @@ a:focus-visible{outline:3px solid var(--action);outline-offset:3px;border-radius
 <p>La app es para público general y no está dirigida a niños menores de 13 años. No recogemos a sabiendas datos de menores.</p>
 
 <h2>Tus derechos</h2>
-<p>Como no tenemos servidor, los datos de la app están en tu teléfono y, si usas el guardado en la nube, en tu cuenta de Google Play Juegos. Los controlas tú: puedes borrarlos desinstalando la app y borrando la copia de la nube como se explica arriba. Sobre los datos que trata Google por los anuncios y las compras, puedes ejercer tus derechos ante Google en <a href="https://myaccount.google.com/data-and-privacy">tu cuenta de Google</a>. Si tienes una duda, escríbenos al correo de arriba.</p>
+<p>Los datos de la app están en tu teléfono, en tu cuenta de Google Play Juegos si usas el guardado en la nube y, si subiste patrones, en Firebase. Los controlas tú: puedes borrarlos desinstalando la app, borrando la copia de la nube y usando Borrar mis patrones de la comunidad, como se explica arriba. Sobre los datos que trata Google por los anuncios y las compras, puedes ejercer tus derechos ante Google en <a href="https://myaccount.google.com/data-and-privacy">tu cuenta de Google</a>. Si tienes una duda, escríbenos al correo de arriba.</p>
 
 <h2>Cambios</h2>
 <p>Si esta política cambia, publicaremos la nueva versión en esta misma dirección con su fecha. Si el cambio afecta a cómo se usan tus datos, lo diremos también en la ficha de la app. Desde la app puedes abrir esta política cuando quieras en Ajustes → Política de privacidad.</p>
